@@ -1,0 +1,8 @@
+@font-face{font-family:Doran;src:url(../fonts/Doran-100.woff2) format("woff2");font-weight:100;font-style:normal;font-display:swap}
+@font-face{font-family:Doran;src:url(../fonts/Doran-300.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:Doran;src:url(../fonts/Doran-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Doran;src:url(../fonts/Doran-500.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:Doran;src:url(../fonts/Doran-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:Doran;src:url(../fonts/Doran-800.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
+
+body,button,input,select,textarea{font-family:Doran,Tahoma,Arial,sans-serif}.official-icon{width:36px;height:36px;object-fit:contain;display:block;margin-bottom:12px}.audience span{display:inline-flex;align-items:center;gap:7px}.audience .official-icon{width:22px;height:22px;margin:0}.preview aside span{display:flex;align-items:center;gap:5px}.preview aside .sidebar-icon{width:15px;height:15px;flex:none;border-radius:0}.preloader{animation:brand-exit .3s 1s both!important;pointer-events:none!important}.preloader img{clip-path:none;animation:brand-enter .65s ease-out both;width:min(180px,45vw)}@keyframes brand-enter{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}@keyframes brand-exit{to{opacity:0;visibility:hidden}}@media(prefers-reduced-motion:reduce){.preloader{display:none!important}}@media(max-width:480px){.preview aside span:not(.active){display:none}.brand img{width:76px}}
